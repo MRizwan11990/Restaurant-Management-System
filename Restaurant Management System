@@ -1,0 +1,66 @@
+1. Project Overview
+
+The Restaurant Management System (RMS) is a desktop-based (offline) application designed to simplify and automate daily restaurant operations.
+The main purpose of this system is to efficiently manage orders, menu items, billing, and customer records, ensuring smooth and organized workflow.
+
+This system helps reduce manual work, save time, and minimize human errors. It enables restaurant staff to take orders, generate bills, and securely store all data in a local database.
+
+2. Main Features
+1. Admin Login
+
+Secure login system for administrators.
+
+Add, edit, or remove staff accounts.
+
+2. Menu Management
+
+Add, update, or delete menu items (name, price, and category).
+
+Display a complete list of available dishes.
+
+3. Order Management
+
+Create new customer orders.
+
+Add multiple items to a single order.
+
+Automatically calculate total amounts.
+
+4. Billing System
+
+Generate and print customer bills automatically.
+
+Include tax and discount options.
+
+5. Customer Management
+
+Store customer details such as name, contact number, and order history.
+
+6. Reports
+
+Generate daily sales reports.
+
+Track best-selling food items and performance metrics.
+
+3. Technology Used
+
+Frontend: HTML / CSS / Java / Python (depending on the chosen programming language)
+
+Backend: MySQL or SQLite Database
+
+Platform: Offline Desktop Application (Single Server System)
+
+4. Advantages
+
+Fast and error-free restaurant operations.
+
+Simple and user-friendly interface.
+
+Reduces paperwork and saves time.
+
+Provides quick access to organized data and reports.
+
+5. Conclusion
+
+The Restaurant Management System is an efficient and user-friendly software solution that automates all key restaurant operations — from taking customer orders to generating accurate bills.
+It is an ideal solution for small and medium-sized restaurants aiming to modernize their management process, improve service quality, and enhance overall operational efficiency.
